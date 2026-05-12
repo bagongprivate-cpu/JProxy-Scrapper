@@ -2,6 +2,7 @@ import requests
 import concurrent.futures
 import threading
 import urllib3
+import colorama
 from collections import defaultdict
 
 urllib3.disable_warnings()
