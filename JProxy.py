@@ -2,7 +2,6 @@ import requests
 import concurrent.futures
 import threading
 import urllib3
-import colorama
 from collections import defaultdict
 
 urllib3.disable_warnings()
@@ -32,15 +31,18 @@ SOURCES = {
     "http": [
         "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
         "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+        "https://github.com/zloi-user/hideip.me/raw/refs/heads/main/http.txt",
     ],
     "socks4": [
         "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt",
         "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
+        'https://github.com/zloi-user/hideip.me/raw/refs/heads/main/socks4.txt',
     ],
     "socks5": [
         "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
         "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
         "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/socks5/data.txt",
+        'https://github.com/zloi-user/hideip.me/raw/refs/heads/main/socks5.txt',
 
     ]
 }
@@ -94,6 +96,7 @@ def check_proxy(proxy):
 
         # warna terminal
         GREEN = "\033[92m"
+        YELLOW = "\033[93m"
         RED = "\033[91m"
         RESET = "\033[0m"
 
@@ -147,7 +150,7 @@ def check_proxy(proxy):
                     GREEN,
                     RESET,
 
-                    GREEN,
+                    YELLOW,
                     proxy,
                     RESET,
 
