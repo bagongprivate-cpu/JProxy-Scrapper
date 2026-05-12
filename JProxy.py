@@ -96,7 +96,7 @@ def check_proxy(proxy):
 
         # warna terminal
         GREEN = "\033[92m"
-        YELLOW = "\033[93m"
+        CREAM = "\033[38;5;230m"
         RED = "\033[91m"
         RESET = "\033[0m"
 
@@ -150,7 +150,7 @@ def check_proxy(proxy):
                     GREEN,
                     RESET,
 
-                    YELLOW,
+                    CREAM,
                     proxy,
                     RESET,
 
